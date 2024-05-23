@@ -12,6 +12,7 @@ Je kan er ook gegevens toevoegen, verwijderen, bekijken en nog veel meer.
 2. het mapje dat je hebt aangemaakt doe je open in je vscode.
 3. In je vscode maak je een nieuwe file aan met de naam "docker-compose.yml".
 4. nadat je dit hebt gedaan ga je deze code in de file zetten.
+
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/7ddf0199-f9d3-441e-8033-e2422b75c8bb)
 
 
