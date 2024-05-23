@@ -19,6 +19,11 @@ Je kan er ook gegevens toevoegen, verwijderen, bekijken en nog veel meer.
 
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/16a26f1d-f7d2-4f9d-93ac-f11403a0ae7c)
 
+6. In de terminal gaan we docker-compose up typen, die zoekt het docker-compose.yml bestand, leest het bestand uit, bouwt docker images, start containers en nog meer.
+
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/ff11741d-00e4-4231-841b-8470cfe85994)
+
+
 
 
 
