@@ -15,5 +15,10 @@ Je kan er ook gegevens toevoegen, verwijderen, bekijken en nog veel meer.
 
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/7ddf0199-f9d3-441e-8033-e2422b75c8bb)
 
+5. Je hebt je code geïmplementeerd nu open je een terminal in je vscode.
+
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/16a26f1d-f7d2-4f9d-93ac-f11403a0ae7c)
+
+
 
 
