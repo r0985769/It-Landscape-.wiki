@@ -29,6 +29,7 @@ Je kan er ook gegevens toevoegen, verwijderen, bekijken en nog veel meer.
 
 8. Dan kom je op een pagina uit waar je je naam en wachtwoord moet geven, daar heb ik staan als naam 'username' en als wachtwoord 'password'.
 9. Als je dat hebt gedaan kom je op een pagina uit van Mongo Express.
+   Daar zie je alle databases staan en kan je er ook nieuwe toevoegen via create database.
 
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/6d2b115c-c086-4ec0-8936-709cf2e1b343)
 
