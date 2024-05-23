@@ -23,6 +23,10 @@ Je kan er ook gegevens toevoegen, verwijderen, bekijken en nog veel meer.
 
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/ff11741d-00e4-4231-841b-8470cfe85994)
 
+7. Nu je alles hebt aangemaakt gaan we naar de docker desktop, naar containers en druk je op 8082:8081.
+
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/871c9824-e77e-45e1-ae12-584d1da0a559)
+
 
 
 
