@@ -8,5 +8,9 @@ Mongo express wordt gebruikt om met de mongo databases te communiceren en die da
 Je kan er ook gegevens toevoegen, verwijderen, bekijken en nog veel meer.
 
 # opstarten MongoDb en express
+1. Om te beginnen maak je een mapje aan waar je in gaat moeten werken, dat kan in je terminal(mkdir "naam") of gewoon in je windows verkenner.
+2. het mapje dat je hebt aangemaakt doe je open in je vscode.
+3. In je vscode maak je een nieuwe file aan met de naam "docker-compose.yml".
+
 
 
