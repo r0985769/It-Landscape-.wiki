@@ -14,6 +14,7 @@ Je kan er ook gegevens toevoegen, verwijderen, bekijken en nog veel meer.
 4. nadat je dit hebt gedaan ga je deze code in de file zetten.
 
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/7ddf0199-f9d3-441e-8033-e2422b75c8bb)
+### Services:
  **version:** 3.8 betekent dat die de versie van docker compose 3.8 gebruikt.
 
 **image:** 'mongo:latest' betekent dat je de nieuwste versie gebruikt van mongo image.
@@ -21,6 +22,16 @@ Je kan er ook gegevens toevoegen, verwijderen, bekijken en nog veel meer.
 **ports:** betekent dat poort 27017 van de container gemapt wordt naar poort 27018 op de host, waardoor de database beschikbaar is op poort 27018 van de host.
 
 **volumes:** betekent dat die gegevens opslaat van de mongodatabase, ook als je containers verwijderd worden of opnieuw worden gestart dan wordt dat naar die map opgeslagen.
+
+### Express:
+**image:** is terug hetzelfde, dat je de laatste versie gebruikt van de mongo image.
+
+**Ports:** ook hetzelfde, dat poort 8081 van de container gemapt wordt naar poort 8082 op de host, waardoor de database beschikbaar is op poort 8082 van de host.
+
+**Environment:** Hier worden je gebruikersnaam en wachtwoord ingesteld om in je database te kunnen.
+
+Volumes: docker-volume met de naam 'my data' , wordt gebruikt om gegevens op te slaan.
+
 
 5. Je hebt je code geïmplementeerd nu open je een terminal in je vscode.
 
