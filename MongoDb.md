@@ -30,7 +30,7 @@ Je kan er ook gegevens toevoegen, verwijderen, bekijken en nog veel meer.
 
 **Environment:** Hier worden je gebruikersnaam en wachtwoord ingesteld om in je database te kunnen.
 
-Volumes: docker-volume met de naam 'my data' , wordt gebruikt om gegevens op te slaan.
+**Volumes:** docker-volume met de naam 'my data' , wordt gebruikt om gegevens op te slaan.
 
 
 5. Je hebt je code geïmplementeerd nu open je een terminal in je vscode.
