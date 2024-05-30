@@ -14,6 +14,7 @@ Voor met wordpress een website te maken met een docker-compose moeten we eerst e
 
 2.2 Daarna openen we visual studio code en maken we een mapje aan voor een docker-compose file, ik heb de folder de naam 'WordPress' gegeven maar dit kan je zelf kiezen.
 2.3 Nu je een folder hebt aangemaakt gaan we een docker-compose file aanmaken met de naam 'docker-compose.yaml'.
+
 2.4 We hebben nu een folder en een docker-compose file, nu gaan we alles installeren via de file. Deze code moet je kopiëren.
 
 <details>
