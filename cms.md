@@ -19,57 +19,8 @@ Voor met wordpress een website te maken met een docker-compose moeten we eerst e
 
 <details>
 <summary>foto</summary>
-`version: '3.9'`
-`services:`
-  `# database`
-  `db:`
-    `image: mysql:latest`
-    `volumes:`
-      `- db_data_volume:/var/lib/mysql`
-    `restart: always`
-    `environment:`
-      `MYSQL_ROOT_PASSWORD: password`
-      `MYSQL_DATABASE: wordpress`
-      `MYSQL_USER: wordpress`
-      `MYSQL_PASSWORD: wordpress`
-    `networks:`
-      `- dockerwp`
-  `# phpadmin`
-  `phpmyadmin:`
-    `depends_on:`
-      `- db`
-    `image: phpmyadmin`
-    `restart: always`
-    `ports:`
-      `- "8080:80"`
-    `environment:`
-      `PMA_HOST: db`
-      `MYSQL_ROOT_PASSWORD: password`
-    `networks:`
-      `- dockerwp`
-  `# wordpress`
-  `wordpress:`
-    `depends_on:`
-      `- db`
-    `image: wordpress:latest`
-    `volumes:`
-      `- wordpress_data_volume:/var/www/html`
-      `- ./src:/var/www/html`
-    `ports:`
-      `- "8000:80"`
-    `restart: always`
-    `environment:`
-      `WORDPRESS_DB_HOST: db`
-      `WORDPRESS_DB_USER: wordpress`
-      `WORDPRESS_DB_PASSWORD: wordpress`
-      `WORDPRESS_DB_NAME: wordpress`
-    `networks:`
-      `- dockerwp`
-`networks:`
-  `dockerwp:`
-`volumes:`
-  `db_data_volume: {}`
-  `wordpress_data_volume: {}`
+
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/f6e9c555-b020-4d37-b0dc-61222a61b3ef)
 
 
 </details>
