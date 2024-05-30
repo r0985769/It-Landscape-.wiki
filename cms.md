@@ -27,6 +27,7 @@ ik heb de folder de naam 'WordPress' gegeven maar dit kan je zelf kiezen.
 </details>
 
 2.5 Na dat we de code hebben gekopiëerd, gaan we de terminal openen.
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/424b0021-f3bd-4812-9594-685f2d6d291a)
 
 
 
