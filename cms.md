@@ -16,8 +16,10 @@ Voor met wordpress een website te maken met een docker-compose moeten we eerst e
 2.3 Nu je een folder hebt aangemaakt gaan we een docker-compose file aanmaken met de naam 'docker-compose.yaml'.
 2.4 We hebben nu een folder en een docker-compose file, nu gaan we alles installeren via de file. Deze code moet je kopiëren.
 
+<details>
+<summary>foto</summary>
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/7c3c45ce-1137-42b3-8cd4-3ef9c95a84fc)
-
+</details>
 
 
  
