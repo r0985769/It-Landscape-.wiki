@@ -71,6 +71,7 @@ Voor met wordpress een website te maken met een docker-compose moeten we eerst e
   `db_data_volume: {}`
   `wordpress_data_volume: {}`
 
+
 </details>
 
 
