@@ -1,9 +1,9 @@
-# Inleiding
+# 1. Inleiding
 
 Docker is een computerprogramma dat is ontworpen om het bouwen, delen en uitvoeren van containers te vereenvoudigen. Het wordt gebruikt om softwarepakketten uit te voeren die ‘containers’ worden genoemd. Met Docker kun je een Docker- image maken waarin staat welke software en instellingen moeten worden opgenomen, dan kan je die op de DockerHub zetten zodat iedereen het kan downloaden en gebruiken. Om Docker te gebruiken moet je het eerst downloaden door naar de officiële site te gaan en dan het te installeren. [docker](https://www.docker.com/get-started/)
 
 
-# Installatie docker
+# 2. Installatie docker
 
 Om docker te installeren ga je naar de website van [docker](https://www.docker.com/get-started/) .
 Daar kies je de download die geschikt is voor uw pc en dan druk je op downloaden.
@@ -13,4 +13,22 @@ Erna ga je naar de terminal en typ je het commando 'docker -v' in daar ga je zie
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/e4fdc67e-3f57-409c-918a-1872c77c8173)
 
 
-# Docker commands
+# 3. Docker commands
+
+1. docker build: maakt een image aan van een dockerfile.
+2. docker pull:  haalt een image van Docker Hub naar je systeem.
+3. docker run: Start een nieuwe container op basis van een image.
+4. docker ps: Toont een lijst van draaiende containers.
+5. docker stop: Stopt een draaiende container.
+6. docker rm: Verwijdert een container.
+7. docker images: Toont een lijst van gedownloade images.
+8. docker rmi: Verwijdert een image.
+
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/2eae0d29-d6eb-413f-9cfc-9bc5dcc84c79)
+
+
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/2c38e045-a6da-4207-a032-9a9a9f20c4aa)
+
+
+
+
