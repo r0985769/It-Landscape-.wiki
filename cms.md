@@ -10,6 +10,7 @@ Ik heb dan gekozen voor Wordpress omdat ik daar gemakkelijk iets over vond op he
 
 # 2. set-up
 Voor met wordpress een website te maken met een docker-compose moeten we eerst een paar dingen aanmaken.
+
 2.1 Om te beginnen openen we de docker desktop app door te drukken op dit icoontje op je laptop.
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/93b95a78-ae42-4bf8-ab66-24f92b425f24)
 
