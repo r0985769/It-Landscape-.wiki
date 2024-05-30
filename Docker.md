@@ -26,8 +26,13 @@ Erna ga je naar de terminal en typ je het commando 'docker -v' in daar ga je zie
 
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/2eae0d29-d6eb-413f-9cfc-9bc5dcc84c79)
 
+Hier zie je dat er een lijst van draaiende containers wordt getoond en dan zie je ook dat die daarboven aan het draaien is.
+
 
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/2c38e045-a6da-4207-a032-9a9a9f20c4aa)
+
+Bij deze foto zie je dat ik 'docker stop [id van container] ' heb getypt en dan stopt de container ook met draaien.
+
 
 
 
