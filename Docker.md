@@ -37,11 +37,9 @@ Bij deze foto zie je dat ik 'docker stop [id van container] ' heb getypt en dan 
 # 4. Dockerfile
 
 Een Dockerfile is een tekstdocument dat wordt gebruikt om een containerimage te maken. Het bevat instructies voor de image-builder over de commando’s die moeten worden uitgevoerd, bestanden die moeten worden gekopieerd, het opstartcommando en nog andere.
-Hier zijn enkele van de belangrijkste instructies die je kunt gebruiken in een Dockerfile:
+Hier zijn enkele instructies die je kunt gebruiken in een Dockerfile:
 
 ADD: Voeg lokale of externe bestanden en mappen toe aan de image.
-
-ARG: Gebruik buildtijdvariabelen.
 
 CMD: Specificeer standaardcommando’s.
 
@@ -54,8 +52,6 @@ ENV: Stel omgevingsvariabelen in.
 EXPOSE: Beschrijf op welke poorten je applicatie luistert.
 
 FROM: Creëer een nieuwe buildfase op basis van een basisimage.
-
-HEALTHCHECK: Controleer de gezondheid van een container bij het opstarten.
 
 LABEL: Voeg metadata toe aan een image.
 
@@ -73,5 +69,10 @@ hier een voorbeeld van een dockerfile:
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/f6e9c555-b020-4d37-b0dc-61222a61b3ef)
 
 </details>
+
+
+# Docker compose
+
+
 
 
