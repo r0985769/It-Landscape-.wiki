@@ -65,4 +65,13 @@ VOLUME: Maak volumekoppelingen.
 
 WORKDIR: Wijzig de werkdirectory.
 
+hier een voorbeeld van een dockerfile:
+<details>
+
+<summary>foto</summary>
+
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/f6e9c555-b020-4d37-b0dc-61222a61b3ef)
+
+</details>
+
 
