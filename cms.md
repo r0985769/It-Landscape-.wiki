@@ -18,7 +18,7 @@ Voor met wordpress een website te maken met een docker-compose moeten we eerst e
 
 <details>
 <summary>foto</summary>
-![image](https://github.com/r0985769/It-Landscape-/assets/161525598/7c3c45ce-1137-42b3-8cd4-3ef9c95a84fc)
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/d9591434-405f-440a-bdd5-eeab2718280b)
 </details>
 
 
