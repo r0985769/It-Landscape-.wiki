@@ -42,7 +42,8 @@ Nu kan je bij actions op de play button drukken om de container aan te zetten.
 
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/b9836afc-b00e-4fd0-8582-dd72ac865909)
 
-2.8 Daarna gaan we naar localhost:8000 of druk je op de port van Wordpress in je container.
+2.8 Daarna gaan we naar localhost:8000 of druk je op de port van Wordpress in je container. 
+
 2.9 Als je dat hebt gedaan kom je op een inlog uit en die hebben we ingesteld bij stap 2.4, daar moet je dan gewoon je wachtwoord en naam in geven en dan kom je op de site van WordPress uit.
 
 
