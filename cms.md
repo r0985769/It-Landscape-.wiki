@@ -18,8 +18,11 @@ Voor met wordpress een website te maken met een docker-compose moeten we eerst e
 2.4 We hebben nu een folder en een docker-compose file, nu gaan we alles installeren via de file. Deze code moet je kopiëren, zie foto.
 
 <details>
+
 <summary>foto</summary>
+
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/f6e9c555-b020-4d37-b0dc-61222a61b3ef)
+
 </details>
 
 
