@@ -1,1 +1,3 @@
-.
+# Inleiding
+
+Docker is een computerprogramma dat is ontworpen om het bouwen, delen en uitvoeren van containers te vereenvoudigen. Het wordt gebruikt om softwarepakketten uit te voeren die ‘containers’ worden genoemd. Met Docker kun je een Docker- image maken waarin staat welke software en instellingen moeten worden opgenomen, dan kan je die op de DockerHub zetten zodat iedereen het kan downloaden en gebruiken. Om Docker te gebruiken moet je het eerst downloaden door naar de officiële site te gaan en dan het te installeren. [docker](https://www.docker.com/get-started/)
