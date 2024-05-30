@@ -34,6 +34,23 @@ Hier zie je dat er een lijst van draaiende containers wordt getoond en dan zie j
 Bij deze foto zie je dat ik 'docker stop [id van container] ' heb getypt en dan stopt de container ook met draaien.
 
 
+# 4. Dockerfile
 
+Een Dockerfile is een tekstdocument dat wordt gebruikt om een containerimage te maken. Het bevat instructies voor de image-builder over de commando’s die moeten worden uitgevoerd, bestanden die moeten worden gekopieerd, het opstartcommando en nog andere.
+Hier zijn enkele van de belangrijkste instructies die je kunt gebruiken in een Dockerfile:
+
+ADD: Voeg lokale of externe bestanden en mappen toe aan de image.
+ARG: Gebruik buildtijdvariabelen.
+CMD: Specificeer standaardcommando’s.
+COPY: Kopieer bestanden en mappen.
+ENTRYPOINT: Specificeer het standaard uitvoerbare bestand.
+ENV: Stel omgevingsvariabelen in.
+EXPOSE: Beschrijf op welke poorten je applicatie luistert.
+FROM: Creëer een nieuwe buildfase op basis van een basisimage.
+HEALTHCHECK: Controleer de gezondheid van een container bij het opstarten.
+LABEL: Voeg metadata toe aan een image.
+RUN: Voer buildcommando’s uit.
+VOLUME: Maak volumekoppelingen.
+WORKDIR: Wijzig de werkdirectory.
 
 
