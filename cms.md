@@ -26,9 +26,25 @@ ik heb de folder de naam 'WordPress' gegeven maar dit kan je zelf kiezen.
 
 </details>
 
-2.5 Na dat we de code hebben gekopiëerd, gaan we de terminal openen.
+
+
+
+
+2.5 Na dat we de code hebben gekopiëerd, gaan we de terminal openen via terminal bovenaan en dan new terminal.
 
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/424b0021-f3bd-4812-9594-685f2d6d291a)
+
+2.6 Als de terminal is geopend gaan we de command 'docker-compose up -d' in typen en daarna op enter drukken.
+Nu worden alle files gedownload wat we nodig hebben voor de website op te zetten.
+
+2.7 nu ga je terug naar de app van docker en bij containers zie je je container van Wordpress staan.
+Nu kan je bij actions op de play button drukken om de container aan te zetten.
+
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/b9836afc-b00e-4fd0-8582-dd72ac865909)
+
+2.8 Daarna gaan we naar localhost:8000 of druk je op de port van Wordpress in je container.
+2.9 Als je dat hebt gedaan kom je op een inlog uit en die hebben we ingesteld bij stap 2.4, daar moet je dan gewoon je wachtwoord en naam in geven en dan kom je op de site van WordPress uit.
+
 
 
 
