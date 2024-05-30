@@ -40,17 +40,29 @@ Een Dockerfile is een tekstdocument dat wordt gebruikt om een containerimage te 
 Hier zijn enkele van de belangrijkste instructies die je kunt gebruiken in een Dockerfile:
 
 ADD: Voeg lokale of externe bestanden en mappen toe aan de image.
+
 ARG: Gebruik buildtijdvariabelen.
+
 CMD: Specificeer standaardcommando’s.
+
 COPY: Kopieer bestanden en mappen.
+
 ENTRYPOINT: Specificeer het standaard uitvoerbare bestand.
+
 ENV: Stel omgevingsvariabelen in.
+
 EXPOSE: Beschrijf op welke poorten je applicatie luistert.
+
 FROM: Creëer een nieuwe buildfase op basis van een basisimage.
+
 HEALTHCHECK: Controleer de gezondheid van een container bij het opstarten.
+
 LABEL: Voeg metadata toe aan een image.
+
 RUN: Voer buildcommando’s uit.
+
 VOLUME: Maak volumekoppelingen.
+
 WORKDIR: Wijzig de werkdirectory.
 
 
