@@ -62,6 +62,10 @@ VOLUME: Maak volumekoppelingen.
 WORKDIR: Wijzig de werkdirectory.
 
 hier een voorbeeld van een dockerfile:
+
+
+# 5. Docker compose
+
 <details>
 
 <summary>foto</summary>
@@ -69,10 +73,6 @@ hier een voorbeeld van een dockerfile:
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/f6e9c555-b020-4d37-b0dc-61222a61b3ef)
 
 </details>
-
-
-# 5. Docker compose
-
 
 
 
