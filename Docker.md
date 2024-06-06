@@ -74,6 +74,11 @@ hier een voorbeeld van een dockerfile:
 
 # 5. Docker compose
 
+Compose is een tool voor het definiëren en uitvoeren van Docker-applicaties met meerdere containers. Met Compose gebruikt u een YAML-bestand om de services van uw applicatie te configureren. Vervolgens maakt en start u met één enkele opdracht alle services vanuit uw configuratie.
+Stel dat u bijvoorbeeld een project bouwt met NodeJS en MongoDB samen. U kunt één image maken waarmee beide containers als een service worden gestart. U hoeft ze niet afzonderlijk te starten. Het opstelbestand is een YML-bestand dat services, netwerken en volumes voor een Docker-container definieert. 
+
+Hier is een voorbeeld van een docker-compose file.
+
 <details>
 
 <summary>foto</summary>
