@@ -63,6 +63,12 @@ WORKDIR: Wijzig de werkdirectory.
 
 hier een voorbeeld van een dockerfile:
 
+<details>
+
+<summary>foto</summary>
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/f5b50fac-2550-42db-b7d7-c9dcf8f0f301)
+</details>
+
 
 # 5. Docker compose
 
