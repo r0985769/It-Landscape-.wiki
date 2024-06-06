@@ -71,7 +71,7 @@ hier een voorbeeld van een dockerfile:
 </details>
 
 
-# Docker compose
+# 5. Docker compose
 
 
 
