@@ -52,6 +52,16 @@ Je kan er ook gegevens toevoegen, verwijderen, bekijken en nog veel meer.
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/6d2b115c-c086-4ec0-8936-709cf2e1b343)
 
 
+# Gebruik mongodb express
+
+Nu gaan we een nieuwe database creëren, dus geef je je database een naam en druk je op 'create database'.
+Dan staat je database tussen de andere databases en druk je op de groene knop 'view' om naar je database te gaan.
+Nu ben je op deze pagina.
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/a27a287f-6e80-4ab5-a015-a3ad53631cb7)
+
+
+
+
 
 
 
