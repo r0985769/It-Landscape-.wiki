@@ -1,6 +1,9 @@
 # 1. Inleiding
 
 Docker is een computerprogramma dat is ontworpen om het bouwen, delen en uitvoeren van containers te vereenvoudigen. Het wordt gebruikt om softwarepakketten uit te voeren die ‘containers’ worden genoemd. Met Docker kun je een Docker- image maken waarin staat welke software en instellingen moeten worden opgenomen, dan kan je die op de DockerHub zetten zodat iedereen het kan downloaden en gebruiken. Om Docker te gebruiken moet je het eerst downloaden door naar de officiële site te gaan en dan het te installeren. [docker](https://www.docker.com/get-started/)
+Docker heeft ook veel voordelen zoals: 
+1. Docker-containers beïnvloeden elkaar of de host waarop ze draaien niet.
+2. Door de populariteit van Docker zijn er bovendien erg veel kant-en-klare Docker-images beschikbaar en allerlei handige tools om Docker te beheren.
 
 
 # 2. Installatie docker
