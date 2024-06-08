@@ -53,4 +53,50 @@ Nu kan je bij actions op de play button drukken om de container aan te zetten.
 #  Gebruik WordPress
 
 
+
+<details>
+
+<summary>foto</summary>
+
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/1f11bddc-f9a5-4a5c-ab55-ede0b66e40f4)
+
+</details>
+
+
+<details>
+
+<summary>foto</summary>
+
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/7422abdd-0e52-403f-af0a-548728c66901)
+
+</details>
+
+
+<details>
+
+<summary>foto</summary>
+
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/fe9bc75a-4a41-4cfb-94a9-efbfb082cb40)
+
+</details>
+
+
+
+<details>
+
+<summary>foto</summary>
+
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/f4f7076c-c1a8-48a5-ba81-9202cf43c9dc)
+
+</details>
+
+
+<details>
+
+<summary>foto</summary>
+
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/bf34dcee-db64-4eb1-bb54-e375336859e1)
+
+</details>
+
  
