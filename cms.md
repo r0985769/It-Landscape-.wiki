@@ -202,6 +202,11 @@ Ook kan je je lettertypes veranderen en er zelf toevoegen via google fonts.
 </details>
 
 De lettertypes kan je zelf downloaden door op deze knop te duwen en dan komt er een scherm tevoorschijn waar je dan op 'lettertypes installeren' moet duwen.
+
+<details>
+
+<summary>foto</summary>
+
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/32354bd5-3bfc-40d9-981b-eb8d3b912cde)
 
-
+</details>
