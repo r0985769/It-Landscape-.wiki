@@ -192,15 +192,6 @@ Bij de sectie 'Thema' kan je je navigatie maken hoe je wilt met navigatie knoppe
 Als je je navigatie een kleurtje wilt geven moet je op je navigatieblok drukken en op 'bewerken' duwen, dan kom je op een pagina terecht met alleen je navigatie en druk je bovenaan op een zwart-wit bolletje.
 Het bolletje is voor je kleuren aan te passen naar welke kleur je wilt.
 Ook kan je je lettertypes veranderen en er zelf toevoegen via google fonts.
-
-<details>
-
-<summary>foto</summary>
-
-![image](https://github.com/r0985769/It-Landscape-/assets/161525598/32354bd5-3bfc-40d9-981b-eb8d3b912cde)
-
-</details>
-
 De lettertypes kan je zelf downloaden door op deze knop te duwen en dan komt er een scherm tevoorschijn waar je dan op 'lettertypes installeren' moet duwen.
 
 <details>
