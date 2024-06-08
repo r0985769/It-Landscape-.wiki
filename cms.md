@@ -50,7 +50,7 @@ Nu kan je bij actions op de play button drukken om de container aan te zetten.
 2.9 Als je dat hebt gedaan kom je op een inlog uit en die hebben we ingesteld bij stap 2.4, daar moet je dan gewoon je wachtwoord en naam in geven en dan kom je op de site van WordPress uit.
 
 
-#  Gebruik WordPress
+#  3. Gebruik WordPress
 
 Ik heb een cv gemaakt met wordpress en dat ziet er zo uit:
 
