@@ -52,7 +52,7 @@ Nu kan je bij actions op de play button drukken om de container aan te zetten.
 
 #  Gebruik WordPress
 
-
+Ik heb een cv gemaakt met wordpress en dat ziet er zo uit:
 
 <details>
 
@@ -99,4 +99,33 @@ Nu kan je bij actions op de play button drukken om de container aan te zetten.
 
 </details>
 
+Nu ga ik alles uitleggen hoe ik dit heb gedaan.
+Ik heb mijn site gemaakt via een theme, als je hetzelfde wilt doen als mij druk je eerst op de 'W' van wordpress bovenaan in de balk.
+
+<details>
+
+<summary>foto</summary>
+
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/c3c0dfce-e026-4355-b4ff-551d2a86e167)
+
+</details>
+
+Nu kom je op een startpagina van wordpress en ga je aan de linkerkant in de navigatie drukken op 'weergave' en daarna op thema's.
+
+<details>
+
+<summary>foto</summary>
+
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/a3923d6f-ee28-4276-abf5-759c5485451b)
+
+</details>
  
+Nu je dit hebt gedaan kom je op een pagina vol thema's uit en kan je nieuwe thema's zoeken en druk je erop.
+
+<details>
+
+<summary>foto</summary>
+
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/44c19343-f485-4e25-b50b-01f8883dcb9b)
+
+</details>
