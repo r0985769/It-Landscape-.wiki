@@ -131,3 +131,19 @@ Als je je thema hebt geïnstalleerd druk je op activeren en is je thema geactive
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/8b4092c9-f140-477e-b648-2ec032b5a095)
 
 </details>
+
+Ik ga nu naar mijn website gaan via de navigatiebalk van boven en hover je over je naam naast de 'w' en druk je op 'website bezoeken'.
+Als je dat hebt gedaan druk je op 'website bewerken' dat naast je naam staat.
+Hier kan je je site bewerken hoe jij dit zelf wilt, door op het plusje te duwen in het blauw zie je verschillende elementen om je site te kunnen bewerken. nu ga ik elk element 1 voor 1 uitleggen.
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/78cf55b6-fa1f-4382-9ccc-7b0a7166dff1)
+Dit zijn alle tekst elementen die je kan gebruiken voor je site voor je tekst te veranderen naar een tabel bv of een lijst en nog veel meer andere dingen. Dan heb je de sectie 'media'.
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/410f2a73-2802-44b2-b454-7075730650c1)
+daar kan je afbeeldigen, video's, audio's en nog meer toevoegen.
+Dan heb je 'ontwerp'. 
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/61d2d435-e35d-4808-930b-e9b64bab8b3e)
+Bij deze sectie kan je knoppen maken zodat je op die knop kan duwen, kolommen, rijen en nog meer.
+
+
+
+
+
