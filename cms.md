@@ -120,12 +120,14 @@ Nu kom je op een startpagina van wordpress en ga je aan de linkerkant in de navi
 
 </details>
  
-Nu je dit hebt gedaan kom je op een pagina vol thema's uit en kan je nieuwe thema's zoeken en druk je erop.
+Nu je dit hebt gedaan kom je op een pagina vol thema's uit en kan je nieuwe thema's toevoegen en druk je erop.
+Je kan dan een thema kiezen en druk je op installeren als je over de thema hovert.
+Als je je thema hebt geïnstalleerd druk je op activeren en is je thema geactiveerd voor je website.
 
 <details>
 
 <summary>foto</summary>
 
-![image](https://github.com/r0985769/It-Landscape-/assets/161525598/44c19343-f485-4e25-b50b-01f8883dcb9b)
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/8b4092c9-f140-477e-b648-2ec032b5a095)
 
 </details>
