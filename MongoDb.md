@@ -58,6 +58,12 @@ Nu gaan we een nieuwe database creëren, dus geef je je database een naam en dru
 Dan staat je database tussen de andere databases en druk je op de groene knop 'view' om naar je database te gaan.
 Nu ben je op deze pagina.
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/a27a287f-6e80-4ab5-a015-a3ad53631cb7)
+Dan druk je nog eens op de groene knop 'view' waar dit naar een andere pagina leidt.
+nu je op de pagina bent gaan we een document toevoegen via 'new document'.
+Daar ga je iets schrijven zoals dit en druk je op 'save':
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/77b8b98c-6b4e-4e66-aa58-246f340327da)
+Als je dat hebt gedaan zie je je document van onder staan.
+
 
 
 
