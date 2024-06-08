@@ -136,6 +136,13 @@ Ik ga nu naar mijn website gaan via de navigatiebalk van boven en hover je over 
 Als je dat hebt gedaan druk je op 'website bewerken' dat naast je naam staat.
 Hier kan je je site bewerken hoe jij dit zelf wilt, door op het plusje te duwen in het blauw zie je verschillende elementen om je site te kunnen bewerken. nu ga ik elk element 1 voor 1 uitleggen.
 
+Dit zijn alle tekst elementen die je kan gebruiken voor je site voor je tekst te veranderen naar een tabel bv of een lijst en nog veel meer andere dingen. Dan heb je de sectie 'media'.
+daar kan je afbeeldigen, video's, audio's en nog meer toevoegen.
+Dan heb je 'ontwerp'. 
+Bij deze sectie kan je knoppen maken zodat je op die knop kan duwen, kolommen, rijen en nog meer.
+Je hebt ook nog 'widgets' waar je dan een kalender kan toevoegen, een zoekbalk en andere dingen.
+Bij de sectie 'Thema' kan je je navigatie maken hoe je wilt met navigatie knoppen enz..
+
 <details>
 
 <summary>foto</summary>
@@ -143,7 +150,7 @@ Hier kan je je site bewerken hoe jij dit zelf wilt, door op het plusje te duwen 
 ![image](https://github.com/r0985769/It-Landscape-/assets/161525598/78cf55b6-fa1f-4382-9ccc-7b0a7166dff1)
 
 </details>
-Dit zijn alle tekst elementen die je kan gebruiken voor je site voor je tekst te veranderen naar een tabel bv of een lijst en nog veel meer andere dingen. Dan heb je de sectie 'media'.
+
 
 <details>
 
@@ -153,8 +160,6 @@ Dit zijn alle tekst elementen die je kan gebruiken voor je site voor je tekst te
 
 </details>
 
-daar kan je afbeeldigen, video's, audio's en nog meer toevoegen.
-Dan heb je 'ontwerp'. 
 
 <details>
 
@@ -164,9 +169,23 @@ Dan heb je 'ontwerp'.
 
 </details>
 
-Bij deze sectie kan je knoppen maken zodat je op die knop kan duwen, kolommen, rijen en nog meer.
+
+
+<details>
+
+<summary>foto</summary>
+
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/896d98a0-0dc4-4f45-ba8d-1f3dd1936240)
+
+</details>
 
 
 
+<details>
 
+<summary>foto</summary>
+
+![image](https://github.com/r0985769/It-Landscape-/assets/161525598/97fa9bc8-6a4b-45d5-a69a-bdf00c3ccd57)
+
+</details>
 
