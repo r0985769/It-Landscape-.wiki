@@ -30,6 +30,25 @@ ik heb de folder de naam 'WordPress' gegeven maar dit kan je zelf kiezen.
 </details>
 
 
+Services:
+version: 3.8 betekent dat die de versie van docker compose 3.8 gebruikt.
+
+image: 'mongo:latest' betekent dat je de nieuwste versie gebruikt van mongo image.
+
+ports: betekent dat poort 27017 van de container gemapt wordt naar poort 27018 op de host, waardoor de database beschikbaar is op poort 27018 van de host.
+
+volumes: betekent dat die gegevens opslaat van de mongodatabase, ook als je containers verwijderd worden of opnieuw worden gestart dan wordt dat naar die map opgeslagen.
+
+Express:
+image: is terug hetzelfde, dat je de laatste versie gebruikt van de mongo image.
+
+Ports: ook hetzelfde, dat poort 8081 van de container gemapt wordt naar poort 8082 op de host, waardoor de database beschikbaar is op poort 8082 van de host.
+
+Environment: Hier worden je gebruikersnaam en wachtwoord ingesteld om in je database te kunnen.
+
+Volumes: docker-volume met de naam 'my data' , wordt gebruikt om gegevens op te slaan.
+
+
 
 
 
